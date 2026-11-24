@@ -1,0 +1,101 @@
+{
+  "description": "Trainable parameter counts from checkpoint-linked training records for the evaluated correction configurations.",
+  "models": [
+    {
+      "key": "shared_velocity",
+      "label": "Shared update \u00b7 velocity",
+      "output": "Velocity-valued",
+      "relationProcessing": "Shared",
+      "trainableParameters": 1535638,
+      "distinctTrainingEpisodes": 61,
+      "initialization": 0,
+      "scalarHiddenWidth": 212,
+      "checkpointSha256": "92e70acad9944040b82ae72258fd2cab86033daec8ff28df03555a1c110e5a4f",
+      "trainingEvidenceSha256": "3eaafbcd8a3e5d88d0d1e815d4d2e86c40cb4af57d28b1535d3aebc0ba5c75da",
+      "vectorChannels": 16,
+      "messageSteps": 4
+    },
+    {
+      "key": "shared_force",
+      "label": "Shared update \u00b7 force",
+      "output": "Bounded force",
+      "relationProcessing": "Shared",
+      "trainableParameters": 1535638,
+      "distinctTrainingEpisodes": 61,
+      "initialization": 0,
+      "scalarHiddenWidth": 212,
+      "checkpointSha256": "96ece3f8f85f80a86a23cf54e5036d8fe6e129e5fabf858e7d0fb1904daaa0ed",
+      "trainingEvidenceSha256": "17d86af8533c2f61e304882f4ff185cec76750c7c98c22f85fad5552fdb732e8",
+      "vectorChannels": 16,
+      "messageSteps": 4
+    },
+    {
+      "key": "separate_velocity",
+      "label": "Separate update \u00b7 velocity",
+      "output": "Velocity-valued",
+      "relationProcessing": "Separate",
+      "trainableParameters": 1119694,
+      "distinctTrainingEpisodes": 61,
+      "initialization": 0,
+      "scalarHiddenWidth": 212,
+      "checkpointSha256": "01120891131ce9292f9e80bd5ffd5a4bc12a27966fa79f0f424280b5c0c8c55b",
+      "trainingEvidenceSha256": "fa388a3c3ea5a6017bedefebef4215bb5d834672b2f05abab10c2f364c627eb7",
+      "vectorChannels": 16,
+      "messageSteps": 4
+    },
+    {
+      "key": "separate_force",
+      "label": "Separate update \u00b7 force",
+      "output": "Bounded force",
+      "relationProcessing": "Separate",
+      "trainableParameters": 1119694,
+      "distinctTrainingEpisodes": 61,
+      "initialization": 0,
+      "scalarHiddenWidth": 212,
+      "checkpointSha256": "16e4ff38a83cd913846ae68deeaded4cba7e66cd8c373c644d9208d02eb5aae1",
+      "trainingEvidenceSha256": "a96b2262082b7f7ca50bc23ac02b05a9670a964897fb9364b1b853f9597c84fc",
+      "vectorChannels": 16,
+      "messageSteps": 4
+    },
+    {
+      "key": "global_mlp",
+      "label": "Global MLP \u00b7 velocity",
+      "output": "Velocity-valued",
+      "relationProcessing": "Global correction",
+      "trainableParameters": 1557864,
+      "distinctTrainingEpisodes": 61,
+      "initialization": 1,
+      "scalarHiddenWidth": 212,
+      "checkpointSha256": "24df704aaedfecbf2e20185faf74955532f6d83e7582992614adc1637b4b4042",
+      "trainingEvidenceSha256": "2a430960504c58837ff93697138c3a87e46401c9398da13b319c7ddda5bbcb50",
+      "vectorChannels": 16,
+      "messageSteps": 4
+    },
+    {
+      "key": "independent_messages",
+      "label": "Independent messages \u00b7 velocity",
+      "output": "Velocity-valued",
+      "relationProcessing": "Independent message weights",
+      "trainableParameters": 5685406,
+      "distinctTrainingEpisodes": 61,
+      "initialization": 1,
+      "scalarHiddenWidth": 212,
+      "checkpointSha256": "41eb51ee5ce603659e9c2570f7790335cdc65106e356721d15145edc66da54fe",
+      "trainingEvidenceSha256": "0ee5e75adf0ea829ba8b181ec07c10461a54817a0038580e36ca4a28b64de3b3",
+      "vectorChannels": 16,
+      "messageSteps": 4
+    },
+    {
+      "key": "particle_gnn",
+      "label": "Particle GNN \u00b7 force",
+      "output": "Force",
+      "relationProcessing": "Particle graph",
+      "trainableParameters": 874492,
+      "distinctTrainingEpisodes": 61,
+      "initialization": 1,
+      "scalarHiddenWidth": 212,
+      "checkpointSha256": "7c477bec90070e1f320383ca00116450f453a251772fc8cc22067feaff7268af",
+      "trainingEvidenceSha256": "c2ab3d63e1fa263a3e233ff83c228f28024cdc7ca8d2e09baa41ee5f8dd0a84c"
+    }
+  ]
+}

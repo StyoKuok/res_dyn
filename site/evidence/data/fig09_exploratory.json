@@ -1,0 +1,80 @@
+[
+  {
+    "figure_id": "fig09_exploratory",
+    "series": "architecture_controls_b128",
+    "model_key": "mlp_global_delta_v",
+    "model_public": "Global MLP velocity correction",
+    "mde_m": 0.4799460144359214,
+    "unit": "m",
+    "stat_kind": "exploratory_two_seeds",
+    "source_path": "archive-record:e19b482d1cdd48a0edbe6749680953ae9e731cc5f26ada6ed694904e9c4cdbf8",
+    "seed": 1,
+    "budget": 128,
+    "reference_single_relation_velocity_mde_m": 0.4952043354883953
+  },
+  {
+    "figure_id": "fig09_exploratory",
+    "series": "architecture_controls_b128",
+    "model_key": "mlp_global_delta_v",
+    "model_public": "Global MLP velocity correction",
+    "mde_m": 0.48713092191684154,
+    "unit": "m",
+    "stat_kind": "exploratory_two_seeds",
+    "source_path": "archive-record:1d11d6369a1c250f7441e0ce40ceaf97610631dd9f5dfe570dda3e45b5b1b9a5",
+    "seed": 2,
+    "budget": 128,
+    "reference_single_relation_velocity_mde_m": 0.4952043354883953
+  },
+  {
+    "figure_id": "fig09_exploratory",
+    "series": "architecture_controls_b128",
+    "model_key": "independent_message_delta_v",
+    "model_public": "Independent-message velocity correction",
+    "mde_m": 0.5246932059845676,
+    "unit": "m",
+    "stat_kind": "exploratory_two_seeds",
+    "source_path": "archive-record:6988a512babaf1288bbbd2898b3e074adf66c274070fa8124780c4ad4f0d1b43",
+    "seed": 1,
+    "budget": 128,
+    "reference_single_relation_velocity_mde_m": 0.4952043354883953
+  },
+  {
+    "figure_id": "fig09_exploratory",
+    "series": "architecture_controls_b128",
+    "model_key": "independent_message_delta_v",
+    "model_public": "Independent-message velocity correction",
+    "mde_m": 0.5780386264425931,
+    "unit": "m",
+    "stat_kind": "exploratory_two_seeds",
+    "source_path": "archive-record:14507a99a6fe624916ca0bd7e9e841d382cdf12e4a8347ee6316b3c15fc280d2",
+    "seed": 2,
+    "budget": 128,
+    "reference_single_relation_velocity_mde_m": 0.4952043354883953
+  },
+  {
+    "figure_id": "fig09_exploratory",
+    "series": "architecture_controls_b128",
+    "model_key": "particle_gnn_force",
+    "model_public": "Particle GNN force correction",
+    "mde_m": 0.5126105447836194,
+    "unit": "m",
+    "stat_kind": "exploratory_two_seeds",
+    "source_path": "archive-record:76c47cba34071fe85d65a26e529224102f08afa43808efd4614556beeb0bb0a0",
+    "seed": 1,
+    "budget": 128,
+    "reference_single_relation_velocity_mde_m": 0.4952043354883953
+  },
+  {
+    "figure_id": "fig09_exploratory",
+    "series": "architecture_controls_b128",
+    "model_key": "particle_gnn_force",
+    "model_public": "Particle GNN force correction",
+    "mde_m": 0.5143971328417588,
+    "unit": "m",
+    "stat_kind": "exploratory_two_seeds",
+    "source_path": "archive-record:08be720866fa484480ff97797a1cb38fb13a91be85a84dcdd943d21ee0fae2a9",
+    "seed": 2,
+    "budget": 128,
+    "reference_single_relation_velocity_mde_m": 0.4952043354883953
+  }
+]

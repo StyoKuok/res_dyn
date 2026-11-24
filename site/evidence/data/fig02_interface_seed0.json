@@ -1,0 +1,74 @@
+[
+  {
+    "figure_id": "fig02_interface",
+    "series": "seed0_full_validation_b128",
+    "model_key": "physics_only",
+    "model_public": "Physics only",
+    "mde_m": 0.45443653619338964,
+    "unit": "m",
+    "stat_kind": "seed0_point_estimate",
+    "source_path": "archive-record:ee68f3aecaaf6a4f4a90935655ec9f87d0833a90b458f8f38c54c37b597deecf",
+    "budget": 128,
+    "condition": "S2_contact_structural"
+  },
+  {
+    "figure_id": "fig02_interface",
+    "series": "seed0_full_validation_b128",
+    "model_key": "calibrated_physics",
+    "model_public": "Calibrated physics",
+    "mde_m": 0.41105934863773985,
+    "unit": "m",
+    "stat_kind": "seed0_point_estimate",
+    "source_path": "archive-record:e805661ae1a9564d9bb4c52531c72bb1d865ca8dc6a4de2aa827cc24aa77ccbf",
+    "budget": 128,
+    "condition": "S2_contact_structural"
+  },
+  {
+    "figure_id": "fig02_interface",
+    "series": "seed0_full_validation_b128",
+    "model_key": "single_graph_delta_v",
+    "model_public": "Single-relation velocity correction",
+    "mde_m": 0.4952043354883953,
+    "unit": "m",
+    "stat_kind": "seed0_point_estimate",
+    "source_path": "archive-record:02bc3055f4f94adcb5318feaf767b60f268563dbe1138841870e79268f8866f5",
+    "budget": 128,
+    "condition": "S2_contact_structural"
+  },
+  {
+    "figure_id": "fig02_interface",
+    "series": "seed0_full_validation_b128",
+    "model_key": "single_graph_force",
+    "model_public": "Single-relation bounded force correction",
+    "mde_m": 0.7574095476851874,
+    "unit": "m",
+    "stat_kind": "seed0_point_estimate",
+    "source_path": "archive-record:45a02d0400834d523b2104ab25a609d5ca612b8322fb25ae11045e54b905e024",
+    "budget": 128,
+    "condition": "S2_contact_structural"
+  },
+  {
+    "figure_id": "fig02_interface",
+    "series": "seed0_full_validation_b128",
+    "model_key": "dual_graph_delta_v",
+    "model_public": "Dual-relation velocity correction",
+    "mde_m": 0.5065652731990384,
+    "unit": "m",
+    "stat_kind": "seed0_point_estimate",
+    "source_path": "archive-record:dc035fb8241efc04356ce5da55511087c86929f37864cbf6d7bc961e3b480ce9",
+    "budget": 128,
+    "condition": "S2_contact_structural"
+  },
+  {
+    "figure_id": "fig02_interface",
+    "series": "seed0_full_validation_b128",
+    "model_key": "dual_graph_bounded_force",
+    "model_public": "Dual-relation bounded force correction",
+    "mde_m": 0.6438731189937628,
+    "unit": "m",
+    "stat_kind": "seed0_point_estimate",
+    "source_path": "archive-record:83d1bccbbbad0065b80f970aa217790f1a48704ce88d5db95e377a38e04c47d9",
+    "budget": 128,
+    "condition": "S2_contact_structural"
+  }
+]

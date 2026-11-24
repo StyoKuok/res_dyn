@@ -1,0 +1,93 @@
+[
+  {
+    "figure_id": "fig03_conditions",
+    "series": "condition_comparison_b128",
+    "model_key": "single_graph_delta_v",
+    "model_public": "Single-relation velocity correction",
+    "mde_m": 0.5463573805313512,
+    "unit": "m",
+    "stat_kind": "seed0_point_estimate",
+    "source_path": "archive-record:b04656b388c8eebbaaa7546ca362ad2dfc0e0f388aba7d372153202063d05008",
+    "condition": "S0_match",
+    "condition_public": "Near-match reference",
+    "budget": 128
+  },
+  {
+    "figure_id": "fig03_conditions",
+    "series": "condition_comparison_b128",
+    "model_key": "dual_graph_bounded_force",
+    "model_public": "Dual-relation bounded force correction",
+    "mde_m": 0.6910165629042875,
+    "unit": "m",
+    "stat_kind": "seed0_point_estimate",
+    "source_path": "archive-record:376c7df6738ed4bf621f472792c9b847ec2b82691c2a5a9a6689993df1be3de2",
+    "condition": "S0_match",
+    "condition_public": "Near-match reference",
+    "budget": 128
+  },
+  {
+    "figure_id": "fig03_conditions",
+    "series": "condition_comparison_b128",
+    "model_key": "single_graph_delta_v",
+    "model_public": "Single-relation velocity correction",
+    "mde_m": 0.5070519054270088,
+    "unit": "m",
+    "stat_kind": "seed0_point_estimate",
+    "source_path": "archive-record:b4dbe1a29ee9fdec704022211629599e7740b6e8ed645c2efc8d56eda66e31e3",
+    "condition": "S1_parameter",
+    "condition_public": "In-family parameter discrepancy",
+    "budget": 128
+  },
+  {
+    "figure_id": "fig03_conditions",
+    "series": "condition_comparison_b128",
+    "model_key": "dual_graph_bounded_force",
+    "model_public": "Dual-relation bounded force correction",
+    "mde_m": 0.6160960949011208,
+    "unit": "m",
+    "stat_kind": "seed0_point_estimate",
+    "source_path": "archive-record:32230823957fef4299a771a3e240b0bed492d7c530d67131d5f7aefe6014ecbe",
+    "condition": "S1_parameter",
+    "condition_public": "In-family parameter discrepancy",
+    "budget": 128
+  },
+  {
+    "figure_id": "fig03_conditions",
+    "series": "condition_comparison_b128",
+    "model_key": "single_graph_delta_v",
+    "model_public": "Single-relation velocity correction",
+    "mde_m": 0.4952043354883953,
+    "unit": "m",
+    "stat_kind": "seed0_point_estimate",
+    "source_path": "archive-record:02bc3055f4f94adcb5318feaf767b60f268563dbe1138841870e79268f8866f5",
+    "condition": "S2_contact_structural",
+    "condition_public": "Contact-structural discrepancy",
+    "budget": 128
+  },
+  {
+    "figure_id": "fig03_conditions",
+    "series": "condition_comparison_b128",
+    "model_key": "dual_graph_bounded_force",
+    "model_public": "Dual-relation bounded force correction",
+    "mde_m": 0.6438731189937628,
+    "unit": "m",
+    "stat_kind": "seed0_point_estimate",
+    "source_path": "archive-record:83d1bccbbbad0065b80f970aa217790f1a48704ce88d5db95e377a38e04c47d9",
+    "condition": "S2_contact_structural",
+    "condition_public": "Contact-structural discrepancy",
+    "budget": 128
+  },
+  {
+    "figure_id": "fig03_conditions",
+    "series": "condition_comparison_b128",
+    "model_key": "calibrated_physics",
+    "model_public": "Calibrated physics",
+    "mde_m": 0.41105934863773985,
+    "unit": "m",
+    "stat_kind": "seed0_point_estimate",
+    "source_path": "archive-record:e805661ae1a9564d9bb4c52531c72bb1d865ca8dc6a4de2aa827cc24aa77ccbf",
+    "condition": "S2_contact_structural",
+    "condition_public": "Contact-structural discrepancy",
+    "budget": 128
+  }
+]

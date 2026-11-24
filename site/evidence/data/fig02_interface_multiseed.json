@@ -1,0 +1,164 @@
+[
+  {
+    "figure_id": "fig02_interface",
+    "series": "multiseed_full_validation_b128",
+    "model_key": "single_graph_delta_v",
+    "model_public": "Single-relation velocity correction",
+    "mde_m": 0.4952043354883953,
+    "unit": "m",
+    "stat_kind": "single_seed_mean",
+    "source_path": "archive-record:02bc3055f4f94adcb5318feaf767b60f268563dbe1138841870e79268f8866f5",
+    "budget": 128,
+    "seed": 0,
+    "condition": "S2_contact_structural"
+  },
+  {
+    "figure_id": "fig02_interface",
+    "series": "multiseed_full_validation_b128",
+    "model_key": "single_graph_delta_v",
+    "model_public": "Single-relation velocity correction",
+    "mde_m": 0.48828317087447437,
+    "unit": "m",
+    "stat_kind": "single_seed_mean",
+    "source_path": "archive-record:f8b9598160faa089b3982817a119107b5f793c838ddf2cc7e0c2ce75588c5bd9",
+    "budget": 128,
+    "seed": 1,
+    "condition": "S2_contact_structural"
+  },
+  {
+    "figure_id": "fig02_interface",
+    "series": "multiseed_full_validation_b128",
+    "model_key": "single_graph_delta_v",
+    "model_public": "Single-relation velocity correction",
+    "mde_m": 0.5928868580710233,
+    "unit": "m",
+    "stat_kind": "single_seed_mean",
+    "source_path": "archive-record:3e6821a5033f3c92d2831a925d38db78d3d1bbfcd3f44b5b50a7bf21a4713915",
+    "budget": 128,
+    "seed": 2,
+    "condition": "S2_contact_structural"
+  },
+  {
+    "figure_id": "fig02_interface",
+    "series": "multiseed_summary_b128",
+    "model_key": "single_graph_delta_v",
+    "model_public": "Single-relation velocity correction",
+    "mde_m_mean": 0.5254581214779642,
+    "mde_m_std": 0.04776296695701488,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "stat_kind": "seed_level_descriptive",
+    "budget": 128
+  },
+  {
+    "figure_id": "fig02_interface",
+    "series": "multiseed_full_validation_b128",
+    "model_key": "dual_graph_delta_v",
+    "model_public": "Dual-relation velocity correction",
+    "mde_m": 0.5065652731990384,
+    "unit": "m",
+    "stat_kind": "single_seed_mean",
+    "source_path": "archive-record:dc035fb8241efc04356ce5da55511087c86929f37864cbf6d7bc961e3b480ce9",
+    "budget": 128,
+    "seed": 0,
+    "condition": "S2_contact_structural"
+  },
+  {
+    "figure_id": "fig02_interface",
+    "series": "multiseed_full_validation_b128",
+    "model_key": "dual_graph_delta_v",
+    "model_public": "Dual-relation velocity correction",
+    "mde_m": 0.4774689812413996,
+    "unit": "m",
+    "stat_kind": "single_seed_mean",
+    "source_path": "archive-record:594caaeda2929754b5d59cd648aec6404ee8fad60d4207c0d2e2883f2331c3fd",
+    "budget": 128,
+    "seed": 1,
+    "condition": "S2_contact_structural"
+  },
+  {
+    "figure_id": "fig02_interface",
+    "series": "multiseed_full_validation_b128",
+    "model_key": "dual_graph_delta_v",
+    "model_public": "Dual-relation velocity correction",
+    "mde_m": 0.4893661720554829,
+    "unit": "m",
+    "stat_kind": "single_seed_mean",
+    "source_path": "archive-record:64e1400033228603f81c8747f9d99acff97b2b9322cc334fe657455193b2261d",
+    "budget": 128,
+    "seed": 2,
+    "condition": "S2_contact_structural"
+  },
+  {
+    "figure_id": "fig02_interface",
+    "series": "multiseed_summary_b128",
+    "model_key": "dual_graph_delta_v",
+    "model_public": "Dual-relation velocity correction",
+    "mde_m_mean": 0.4911334754986403,
+    "mde_m_std": 0.011944066100402797,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "stat_kind": "seed_level_descriptive",
+    "budget": 128
+  },
+  {
+    "figure_id": "fig02_interface",
+    "series": "multiseed_full_validation_b128",
+    "model_key": "dual_graph_bounded_force",
+    "model_public": "Dual-relation bounded force correction",
+    "mde_m": 0.6438731189937628,
+    "unit": "m",
+    "stat_kind": "single_seed_mean",
+    "source_path": "archive-record:83d1bccbbbad0065b80f970aa217790f1a48704ce88d5db95e377a38e04c47d9",
+    "budget": 128,
+    "seed": 0,
+    "condition": "S2_contact_structural"
+  },
+  {
+    "figure_id": "fig02_interface",
+    "series": "multiseed_full_validation_b128",
+    "model_key": "dual_graph_bounded_force",
+    "model_public": "Dual-relation bounded force correction",
+    "mde_m": 0.785549296017672,
+    "unit": "m",
+    "stat_kind": "single_seed_mean",
+    "source_path": "archive-record:deed93120bea50492eb4e046b29f9eeb602a4ff0996a888f2e62d4c4f52f483e",
+    "budget": 128,
+    "seed": 1,
+    "condition": "S2_contact_structural"
+  },
+  {
+    "figure_id": "fig02_interface",
+    "series": "multiseed_full_validation_b128",
+    "model_key": "dual_graph_bounded_force",
+    "model_public": "Dual-relation bounded force correction",
+    "mde_m": 0.6332442291378902,
+    "unit": "m",
+    "stat_kind": "single_seed_mean",
+    "source_path": "archive-record:592bd7c0a66f77cbe346f7a78227626291b5caba013bba2e0a5319fdfba327eb",
+    "budget": 128,
+    "seed": 2,
+    "condition": "S2_contact_structural"
+  },
+  {
+    "figure_id": "fig02_interface",
+    "series": "multiseed_summary_b128",
+    "model_key": "dual_graph_bounded_force",
+    "model_public": "Dual-relation bounded force correction",
+    "mde_m_mean": 0.687555548049775,
+    "mde_m_std": 0.06942777688835525,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "stat_kind": "seed_level_descriptive",
+    "budget": 128
+  }
+]
