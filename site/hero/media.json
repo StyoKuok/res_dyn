@@ -1,0 +1,595 @@
+{
+  "title_background": "Six simultaneous windows rotate through 24 task recordings.",
+  "clips": [
+    {
+      "id": "rope-library-2385",
+      "video": "rope-library-2385.mp4",
+      "poster": "rope-library-2385.webp",
+      "sha256": "a4e181e0e0536a087e4807d62c9432914946a7378ceb2e73342192c4364babd0",
+      "position_sha256": "154499a15cd8547c7054629647a1ca4c43b81394d7840a560fdd423b90d280ef",
+      "source": {
+        "role": "Archived source-task motion; independent of learned-model evaluation.",
+        "selection": "Twelve evenly spaced ranks of centroid motion among contiguous records; context footage only.",
+        "episode": 2385,
+        "npz_sha256": "29586863d4da2153c03d6700a5a27680ea89fe20f9bb41ea077800a55c54c3be"
+      },
+      "surface_radius_m": 0.0031175310256571897,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "cloth-library-2489",
+      "video": "cloth-library-2489.mp4",
+      "poster": "cloth-library-2489.webp",
+      "sha256": "59e4b1b0cfebd6e2f053dcc4d7a34a92bd539c894ed4d80f92b6867cf2cf8b5a",
+      "position_sha256": "601157adf6178b6162c2bb2627dcbf7c755db2ede04f74aa7065155ebe4648ed",
+      "source": {
+        "role": "Archived source-task motion; independent of learned-model evaluation.",
+        "selection": "Twelve evenly spaced ranks of centroid motion among contiguous records; context footage only.",
+        "episode": 2489,
+        "npz_sha256": "00f08b87393300691a4e6c5c5c8e54eac89b18d32b30534c847a92615957f691"
+      },
+      "surface_radius_m": 0.010304710500327054,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "rope-library-2322",
+      "video": "rope-library-2322.mp4",
+      "poster": "rope-library-2322.webp",
+      "sha256": "7156117571d9fc2774942e4ae351172e00ffcd50589f3ba30244382c7d7e405c",
+      "position_sha256": "3f8a260a0befdadd5a3c1e5f18530ae3f9483ab70804fdc377ff3fe6943dcbf9",
+      "source": {
+        "role": "Archived source-task motion; independent of learned-model evaluation.",
+        "selection": "Twelve evenly spaced ranks of centroid motion among contiguous records; context footage only.",
+        "episode": 2322,
+        "npz_sha256": "3bd6a8521e02c9013e9439bc4c52600e4f1cba73c6fee502308caffdd313c042"
+      },
+      "surface_radius_m": 0.003114773979378788,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "cloth-library-1922",
+      "video": "cloth-library-1922.mp4",
+      "poster": "cloth-library-1922.webp",
+      "sha256": "850a2bd4d4e82ccb260779e02c72f5066227fbdda131375a669f57386d3954d4",
+      "position_sha256": "abd79806957abc746f28cbe922fb26bb71561d0002f7e9fffe7000cfb373dcef",
+      "source": {
+        "role": "Archived source-task motion; independent of learned-model evaluation.",
+        "selection": "Twelve evenly spaced ranks of centroid motion among contiguous records; context footage only.",
+        "episode": 1922,
+        "npz_sha256": "997bdf17ef10d59d60fcb74fea2366b70b7801a0978e5a44b3649ec7af367436"
+      },
+      "surface_radius_m": 0.01494074644370616,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "rope-library-2084",
+      "video": "rope-library-2084.mp4",
+      "poster": "rope-library-2084.webp",
+      "sha256": "5323c93245e4fd2e65ce4c647e201e663a17cb215429c8684ec1187b7247587b",
+      "position_sha256": "832dc700d22125fe19b7cb105e27490e2e6edae26750ec54f83321489a2c3bdc",
+      "source": {
+        "role": "Archived source-task motion; independent of learned-model evaluation.",
+        "selection": "Twelve evenly spaced ranks of centroid motion among contiguous records; context footage only.",
+        "episode": 2084,
+        "npz_sha256": "e04f2389b383ea6288e3c8d1009a1c42ebe09074e1f7e1d7c2ff0af140a13087"
+      },
+      "surface_radius_m": 0.0031169576073770055,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "cloth-library-1678",
+      "video": "cloth-library-1678.mp4",
+      "poster": "cloth-library-1678.webp",
+      "sha256": "e0b602ccd4fee35a5fb9dc96b477b8a180774dec6ca138a49c112b6d5fbbc24d",
+      "position_sha256": "bd604bcfc9727cd691053db7cc91a68aae9a20b2b6bd9d88d38c50f4eb35c018",
+      "source": {
+        "role": "Archived source-task motion; independent of learned-model evaluation.",
+        "selection": "Twelve evenly spaced ranks of centroid motion among contiguous records; context footage only.",
+        "episode": 1678,
+        "npz_sha256": "f7b89e684b620558232ed0deaa7611c256ce8674e7631a80bf7ee0e958fee507"
+      },
+      "surface_radius_m": 0.008929318877111037,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "rope-library-2335",
+      "video": "rope-library-2335.mp4",
+      "poster": "rope-library-2335.webp",
+      "sha256": "b2a5351e250e71c4038737791f208d2a4685e66e7872dc966dbaabf47ead925b",
+      "position_sha256": "65f5f64fc73f3fee7b4d0b48b27e45a8dba91c77a5a6bc7e112d75ec2b09e0b6",
+      "source": {
+        "role": "Archived source-task motion; independent of learned-model evaluation.",
+        "selection": "Twelve evenly spaced ranks of centroid motion among contiguous records; context footage only.",
+        "episode": 2335,
+        "npz_sha256": "d3572043d1861960d021b17d9c05eca81a19580fc9fdf4535dbc4142fd0d8256"
+      },
+      "surface_radius_m": 0.0031100541017102215,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "cloth-library-215",
+      "video": "cloth-library-215.mp4",
+      "poster": "cloth-library-215.webp",
+      "sha256": "5fbe5329055dbf30c3e9559353822ae59e6b4a7f399a9d4108101d11217ee79e",
+      "position_sha256": "43af87616cb7adedf354799513d98f794c4428ffe2db57a2246e1677866c2a1e",
+      "source": {
+        "role": "Archived source-task motion; independent of learned-model evaluation.",
+        "selection": "Twelve evenly spaced ranks of centroid motion among contiguous records; context footage only.",
+        "episode": 215,
+        "npz_sha256": "b453ebda91f668939bc45c6c6bdc83b1d948b8b0a2d4fd946a0fb61ba558917a"
+      },
+      "surface_radius_m": 0.014062729670208801,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "rope-library-718",
+      "video": "rope-library-718.mp4",
+      "poster": "rope-library-718.webp",
+      "sha256": "b06fe04a3de5cc8f12c62b928ddb50de11e7a57379e2616aa7e9f933d97c9be0",
+      "position_sha256": "0753b221b06765981b10ee142f623d60c34b65d488746fae833ad4f45654f67b",
+      "source": {
+        "role": "Archived source-task motion; independent of learned-model evaluation.",
+        "selection": "Twelve evenly spaced ranks of centroid motion among contiguous records; context footage only.",
+        "episode": 718,
+        "npz_sha256": "5b020af312008f2cb0ad7649fc06ea653571936f38bfac8b116a462b942b8665"
+      },
+      "surface_radius_m": 0.0031186195360015834,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "cloth-library-162",
+      "video": "cloth-library-162.mp4",
+      "poster": "cloth-library-162.webp",
+      "sha256": "b654a5a61df401f463caba34b19cee3ffecbfa4f25c99b6eee9f59427a57d437",
+      "position_sha256": "48d4675b033231f57e8b1423670039e606b0857353f7e46218c96ffc8e4e0cd9",
+      "source": {
+        "role": "Archived source-task motion; independent of learned-model evaluation.",
+        "selection": "Twelve evenly spaced ranks of centroid motion among contiguous records; context footage only.",
+        "episode": 162,
+        "npz_sha256": "f9954fda232cb742a26a948ce78649195829c1746700e29cf2d3f9650b266657"
+      },
+      "surface_radius_m": 0.014990870768491241,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "rope-library-504",
+      "video": "rope-library-504.mp4",
+      "poster": "rope-library-504.webp",
+      "sha256": "5ee31332064b163c4dbfc8109150f49df54cf99428e103402b16f354823f95b0",
+      "position_sha256": "b22ace4e6aab65151846669c2e8e13bbb1f5640258f1f2b04b52ec3bf7b19b19",
+      "source": {
+        "role": "Archived source-task motion; independent of learned-model evaluation.",
+        "selection": "Twelve evenly spaced ranks of centroid motion among contiguous records; context footage only.",
+        "episode": 504,
+        "npz_sha256": "9f10a4026a4ca3105c307e2949ec51046c710de637afcbd4942b5b73c1514838"
+      },
+      "surface_radius_m": 0.0031174841760085695,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "cloth-library-991",
+      "video": "cloth-library-991.mp4",
+      "poster": "cloth-library-991.webp",
+      "sha256": "9bf3b184911e791a41cfa61f63d16c0c47f6bf8ecf4cdcc336768cdcc46550bc",
+      "position_sha256": "b9b451ee6895c7eb13bbcdd3cea2b10d7510c5c13b7f71f4f7bba7b5a9b4d9cb",
+      "source": {
+        "role": "Archived source-task motion; independent of learned-model evaluation.",
+        "selection": "Twelve evenly spaced ranks of centroid motion among contiguous records; context footage only.",
+        "episode": 991,
+        "npz_sha256": "c5fd9b6d5c1a7d03be4e2d6a7837ee591df0af7650fa399166a5daef25797482"
+      },
+      "surface_radius_m": 0.014992641588847166,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "rope-library-545",
+      "video": "rope-library-545.mp4",
+      "poster": "rope-library-545.webp",
+      "sha256": "00912ae3990f4b85a3d73e620eadb49855a8d8080fff051409a4c6ca22b29c1e",
+      "position_sha256": "da7c8d44cbc1f86a2600dcea11cf30d2034030a58fa1213f39d5fe3976098bb4",
+      "source": {
+        "role": "Archived source-task motion; independent of learned-model evaluation.",
+        "selection": "Twelve evenly spaced ranks of centroid motion among contiguous records; context footage only.",
+        "episode": 545,
+        "npz_sha256": "c832fa0c7f66caac0541bd92d0b65935b73688e65fb2f92bdb50ad561ad5c70b"
+      },
+      "surface_radius_m": 0.0031169188431927853,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "cloth-library-1138",
+      "video": "cloth-library-1138.mp4",
+      "poster": "cloth-library-1138.webp",
+      "sha256": "012664cf36da591381bebeaa36e875288233704de87d09c270179c4ad567f6aa",
+      "position_sha256": "19d750c9335f23671ac6d8f182e55257f11d371206d9aba517576fd27eb3b035",
+      "source": {
+        "role": "Archived source-task motion; independent of learned-model evaluation.",
+        "selection": "Twelve evenly spaced ranks of centroid motion among contiguous records; context footage only.",
+        "episode": 1138,
+        "npz_sha256": "ff90db29638bd784e45c24f7176b1d2bcc45b8fa0c87eefec106bf3e5ac8e578"
+      },
+      "surface_radius_m": 0.014996693647586554,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "rope-library-65",
+      "video": "rope-library-65.mp4",
+      "poster": "rope-library-65.webp",
+      "sha256": "f2963fbd55dd61255de147cdcd768ef203a156061122d0952b471f85332ac5dc",
+      "position_sha256": "eb6f12a7a611280f965507bf449224d9bfa210490fee9fbd363aed3d870305ab",
+      "source": {
+        "role": "Archived source-task motion; independent of learned-model evaluation.",
+        "selection": "Twelve evenly spaced ranks of centroid motion among contiguous records; context footage only.",
+        "episode": 65,
+        "npz_sha256": "e8667a2d277e6fc28de153d7180bed6fffdaa9b2781179efd54e8388e97163fb"
+      },
+      "surface_radius_m": 0.0031079790479062435,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "cloth-library-146",
+      "video": "cloth-library-146.mp4",
+      "poster": "cloth-library-146.webp",
+      "sha256": "74c106b8262d6042c419ad4092420623d505354151611839d78bf11c6faf01f1",
+      "position_sha256": "644b4892b73b6ef21b19cf0223ebdabc9b8a59192a081879e21133181070ab26",
+      "source": {
+        "role": "Archived source-task motion; independent of learned-model evaluation.",
+        "selection": "Twelve evenly spaced ranks of centroid motion among contiguous records; context footage only.",
+        "episode": 146,
+        "npz_sha256": "8276e21d2557ae65f0adb033df921d74ca1fa94b6e0571fdd16bb843fb969a98"
+      },
+      "surface_radius_m": 0.014974778431095005,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "rope-library-1329",
+      "video": "rope-library-1329.mp4",
+      "poster": "rope-library-1329.webp",
+      "sha256": "c038345e9a0425b79cd55eceaba839b3e0a402cc7b5f699a054a7483de53eb6e",
+      "position_sha256": "b84029059ed91e08d40057fef091e8e6b94dcb120ebdda81ebd35863ed224bc6",
+      "source": {
+        "role": "Archived source-task motion; independent of learned-model evaluation.",
+        "selection": "Twelve evenly spaced ranks of centroid motion among contiguous records; context footage only.",
+        "episode": 1329,
+        "npz_sha256": "8f5e4a07aaa6c4fb58206c0172fd5af9b3852b2e0dcc97b10600e2321debde4a"
+      },
+      "surface_radius_m": 0.0031096093178140214,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "cloth-library-266",
+      "video": "cloth-library-266.mp4",
+      "poster": "cloth-library-266.webp",
+      "sha256": "e395cfda1240a009bf81f32225fa063d0cb32340fdee7104f6a034774b2daacd",
+      "position_sha256": "260b64a57cc09728eef4ce30603ba99ec7ee14b53bf53322e446e10a72407ea4",
+      "source": {
+        "role": "Archived source-task motion; independent of learned-model evaluation.",
+        "selection": "Twelve evenly spaced ranks of centroid motion among contiguous records; context footage only.",
+        "episode": 266,
+        "npz_sha256": "adfaad4982a9c672404f078e4d43dbfd071ce0489aac3e7adfcff2418d3a1b3c"
+      },
+      "surface_radius_m": 0.014554360369006734,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "rope-library-114",
+      "video": "rope-library-114.mp4",
+      "poster": "rope-library-114.webp",
+      "sha256": "037b4910395e3ddeabda6c040daa41a754cc56f083e0053b8c275c6cc2655f19",
+      "position_sha256": "705cb4ebff78b7396acbea1a98f5441eba823f36d3972cbff428068c1304dab9",
+      "source": {
+        "role": "Archived source-task motion; independent of learned-model evaluation.",
+        "selection": "Twelve evenly spaced ranks of centroid motion among contiguous records; context footage only.",
+        "episode": 114,
+        "npz_sha256": "62d5ab51aab2d2919882d0448418871518b95a0221c6043c760348ff244c3613"
+      },
+      "surface_radius_m": 0.0031173304431891874,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "cloth-library-2375",
+      "video": "cloth-library-2375.mp4",
+      "poster": "cloth-library-2375.webp",
+      "sha256": "4b6b5bd466f2a24c309c6f9ac7faa5ae7a40ed34cfe434ff035f35a483b24034",
+      "position_sha256": "fc4058d8c750c8c5ba7d47ceba1aa59d6173325b3fbf5df5e391ca4be35eca00",
+      "source": {
+        "role": "Archived source-task motion; independent of learned-model evaluation.",
+        "selection": "Twelve evenly spaced ranks of centroid motion among contiguous records; context footage only.",
+        "episode": 2375,
+        "npz_sha256": "9b4ff8633d6f9c0a37570db1d33272f876c469b8fbaf7dc94b7fb823fa6258c4"
+      },
+      "surface_radius_m": 0.01498634634981727,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "rope-library-1937",
+      "video": "rope-library-1937.mp4",
+      "poster": "rope-library-1937.webp",
+      "sha256": "ce5e761ea69437d8644dc1916644dcba974aaaa4c0b6df9c3feac059a1f3ed24",
+      "position_sha256": "7774287a4fe5e0d9c7ae389a6b6c663b2a240c126152d4e603b2a2b6fa71da28",
+      "source": {
+        "role": "Archived source-task motion; independent of learned-model evaluation.",
+        "selection": "Twelve evenly spaced ranks of centroid motion among contiguous records; context footage only.",
+        "episode": 1937,
+        "npz_sha256": "86b2a24825d3552cf345430b3d47b413447b61aa33d0048a82afbbc1a53ec6b1"
+      },
+      "surface_radius_m": 0.0031172643064464154,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "cloth-library-1193",
+      "video": "cloth-library-1193.mp4",
+      "poster": "cloth-library-1193.webp",
+      "sha256": "3241d6510b04b51c46eab59749d7368df327ad7feb9159cf57fce462e3420f4c",
+      "position_sha256": "632a2d7a0e902e5bcc9bbe6d341b66879344bbf0533b1985398474f374c4e31a",
+      "source": {
+        "role": "Archived source-task motion; independent of learned-model evaluation.",
+        "selection": "Twelve evenly spaced ranks of centroid motion among contiguous records; context footage only.",
+        "episode": 1193,
+        "npz_sha256": "17cf4876ec4a14360b1d88f85d47ec002e7f3f3d810451f80428a18774a0b8e8"
+      },
+      "surface_radius_m": 0.014988741155534467,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "rope-library-2173",
+      "video": "rope-library-2173.mp4",
+      "poster": "rope-library-2173.webp",
+      "sha256": "57b6bca967dd578f2016fb36449f387a02d00d6de5831d48772f9c454064aadb",
+      "position_sha256": "91a553ed96201eaefffa532fc0feeaa57e103d9fc162df1361d1e8296f57683b",
+      "source": {
+        "role": "Archived source-task motion; independent of learned-model evaluation.",
+        "selection": "Twelve evenly spaced ranks of centroid motion among contiguous records; context footage only.",
+        "episode": 2173,
+        "npz_sha256": "8dd9fb66afe16445353eef4df7c27ed6e610ea9b6b9e3b363e1900f3c2571b5f"
+      },
+      "surface_radius_m": 0.0031180847717643834,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "cloth-library-1414",
+      "video": "cloth-library-1414.mp4",
+      "poster": "cloth-library-1414.webp",
+      "sha256": "e80649dc9656dc22d165eb70d184d50195a1da28d2aae6a8ae4f0812213c211f",
+      "position_sha256": "6ef4ad6a43c3488a0d58c8d471a75fa5880eba0aa85a06fd1113a878ed415914",
+      "source": {
+        "role": "Archived source-task motion; independent of learned-model evaluation.",
+        "selection": "Twelve evenly spaced ranks of centroid motion among contiguous records; context footage only.",
+        "episode": 1414,
+        "npz_sha256": "caa14523e32f911b82a136ce0d4da28b30dce5e67bf9cb3e57a1788c966eea7d"
+      },
+      "surface_radius_m": 0.013313017255115012,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "source-81",
+      "video": "source-81.mp4",
+      "poster": "source-81.webp",
+      "sha256": "ba76856148f7f9df1608ced1ca41e37b25fc36903945ffd3e1c697f071d1c918",
+      "position_sha256": "fc4cc247e50703609deb89fe24b4cdf056b732dff943855c1e6b4caa5dbbffc6",
+      "source": {
+        "role": "Recorded source-scene manipulation replay",
+        "coordinate_semantics": "Original visualization coordinates; all 1000 archived source particles are retained.",
+        "command_semantics": "Prescribed sweep endpoints transformed to source coordinates with the archived inverse similarity transform. Endpoint markers do not encode physical tool geometry.",
+        "frame_semantics": "Saved frames are shown without interpolation; source export labels are retained.",
+        "comparison_semantics": "Task illustration only; this source-scene replay is distinct from the compact evaluation and its model comparisons.",
+        "selection": "The source episodes corresponding to the existing two fixed paired examples are retained; no source-scene prediction score is assigned.",
+        "source_npz_sha256": "ba244e84b03ba7cdfe39fe60420d65ff28828c80f18655f2a4f0aa64cafeab50",
+        "compact_record_sha256": "f8bacf9f5d4c4abc3b6b798dce321812c6112460eda6e0165f173d7eb74a6009",
+        "original_source_sha256": "54d92d989e1ae78069b4eac03bfe0f9337386ada1fc0c3c76c5e4c6b87b8b84b",
+        "export_sha256": "fc4cc247e50703609deb89fe24b4cdf056b732dff943855c1e6b4caa5dbbffc6"
+      },
+      "surface_radius_m": 0.005640677802131661,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "source-51",
+      "video": "source-51.mp4",
+      "poster": "source-51.webp",
+      "sha256": "b2b450f3a886fbe4ce2c9db3d389f16312923721ab93571c3c295dc13441b63f",
+      "position_sha256": "a2c55859e4b6a5624fca0ce226dc09ffbde4dab505ea843ffbb547c8436e2950",
+      "source": {
+        "role": "Recorded source-scene manipulation replay",
+        "coordinate_semantics": "Original visualization coordinates; all 1000 archived source particles are retained.",
+        "command_semantics": "Prescribed sweep endpoints transformed to source coordinates with the archived inverse similarity transform. Endpoint markers do not encode physical tool geometry.",
+        "frame_semantics": "Saved frames are shown without interpolation; source export labels are retained.",
+        "comparison_semantics": "Task illustration only; this source-scene replay is distinct from the compact evaluation and its model comparisons.",
+        "selection": "The source episodes corresponding to the existing two fixed paired examples are retained; no source-scene prediction score is assigned.",
+        "source_npz_sha256": "b8b2fa236cef8e52ad17a103d34fcb1610af4567cec8b4d2344d3df656b19741",
+        "compact_record_sha256": "3a6b555dea470034a12bc99e5dafb3726d9eb3675112dcebadbbc7f6f7c3f91d",
+        "original_source_sha256": "18233f7cbde2a3fca91b803c86f6f63803f98a649a295421fe47e22f0f6e5ddf",
+        "export_sha256": "a2c55859e4b6a5624fca0ce226dc09ffbde4dab505ea843ffbb547c8436e2950"
+      },
+      "surface_radius_m": 0.006300547302298953,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "source-6",
+      "video": "source-6.mp4",
+      "poster": "source-6.webp",
+      "sha256": "217e7c75683425ceee147c9e90357fb67565a7188c2d8460d12bce321faa8bb9",
+      "position_sha256": "f11b28dfbad70ccb9c9804a6dc099cbf4de6bf80de8480a80c43aec76d259775",
+      "source": {
+        "role": "Recorded source-scene motion; not a condition-specific model prediction",
+        "source_npz_sha256": "6a7f403917ed1edc8a33964124dceb38c470221cb0eb0f6e93796dd82f9619d5",
+        "compact_record_sha256": "22bb5a6a9a6f6a84cdd3541a12f29133571a5eec8c27db19fc6f2adb36682978",
+        "command_semantics": "Prescribed endpoints mapped with the stored inverse similarity transform."
+      },
+      "surface_radius_m": 0.005223697106868299,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "source-32",
+      "video": "source-32.mp4",
+      "poster": "source-32.webp",
+      "sha256": "40cb6a6a2358df85869bb746683c0918c48fabf897c204b1ac7a7c5601f4c028",
+      "position_sha256": "dcb24b42b46f8166581003f8be76751c64cab8c9c451f92d34cdeb8718186a68",
+      "source": {
+        "role": "Recorded source-scene motion; not a condition-specific model prediction",
+        "source_npz_sha256": "68860ee7027fb244ad69441a1dfdfcfc4a7a6249b0e091f6b333546a02b79507",
+        "compact_record_sha256": "be92a7eb5df2123f85b23ad7de510eb776393427f1650574afb16990b1adc838",
+        "command_semantics": "Prescribed endpoints mapped with the stored inverse similarity transform."
+      },
+      "surface_radius_m": 0.00665630455199169,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "source-33",
+      "video": "source-33.mp4",
+      "poster": "source-33.webp",
+      "sha256": "1d639e2dc7b13e606e013df29212ede00fe88e64e0f1baca21e3406c36dcabec",
+      "position_sha256": "45f609c828cbbdd57fbe970cfe4e7de7fc103003fb268cc965aaed8e4cac728e",
+      "source": {
+        "role": "Recorded source-scene motion; not a condition-specific model prediction",
+        "source_npz_sha256": "3af02f58ea7bc4b8a370714b27bbb2a87cc086266a2c3bc04267ea9e203a940a",
+        "compact_record_sha256": "be0fcb06b52f0faf982a5afc33bab6fef57051603a59609174ea7166ec76f9ea",
+        "command_semantics": "Prescribed endpoints mapped with the stored inverse similarity transform."
+      },
+      "surface_radius_m": 0.006501175015230305,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    },
+    {
+      "id": "cloth-525",
+      "video": "cloth-525.mp4",
+      "poster": "cloth-525.webp",
+      "sha256": "b3a02136d6ccc609b6fb4d10bc3381f41a5664968e710e7fee8dc0678630782e",
+      "position_sha256": "e6427c1c286e42e74eb62803b6f8403fdc28ae1c466378472f06a4d3d069d198",
+      "source": {
+        "role": "Recorded cloth manipulation from the archived target-domain dataset",
+        "coordinate_semantics": "The 512 archived particle identities and every saved position are retained.",
+        "command_semantics": "Recorded world-space sweep endpoints in the particle coordinate frame; endpoint markers do not encode tool size.",
+        "frame_semantics": "All 15 saved states; no interpolation.",
+        "comparison_semantics": "Task illustration; aggregate target-domain errors are reported separately.",
+        "selection": "First numbered validation episode in the archived cloth manifest; selected to illustrate task dynamics, independently of model error.",
+        "archive_member": "artifacts/forcewm_v2/TG_dax_cloth/F3b_contact_structural/val/archives/episode_525.npz",
+        "archive_member_sha256": "d3c7a7bc5f2e37e47b809bd29fd0ee8c895b6b27c0e0bd8167c58e0f66025579",
+        "backup_sha256": "e5120ec923062f9fdcbf2fe3e379a2078c61001fdf3c36bca396721e07174a9c",
+        "export_sha256": "e6427c1c286e42e74eb62803b6f8403fdc28ae1c466378472f06a4d3d069d198"
+      },
+      "surface_radius_m": 0.014993057841897826,
+      "rendering": "Fixed-radius local isosurface of archived reference particles; command endpoints shown as blue markers. No learned model inference or new dynamics.",
+      "interpolation": "None; saved states held at display rate.",
+      "role": "Task-context recording; not a learned-model prediction or aggregate score."
+    }
+  ],
+  "study_film": {
+    "file": "study-demo.mp4",
+    "sha256": "413623c5f5aa954a509d635a78d19d97e75697c608eb8347c1f6dd5b7715056d",
+    "duration_seconds": 36,
+    "chapters": [
+      {
+        "start": 0,
+        "end": 7,
+        "label": "Interaction"
+      },
+      {
+        "start": 7,
+        "end": 14,
+        "label": "Deformation"
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "label": "Task coverage"
+      },
+      {
+        "start": 23,
+        "end": 30,
+        "label": "Material correspondence"
+      },
+      {
+        "start": 30,
+        "end": 36,
+        "label": "Study context"
+      }
+    ],
+    "recordings": [
+      "rope-library-2385",
+      "cloth-library-2489",
+      "rope-library-2322",
+      "cloth-library-1922",
+      "rope-library-2084",
+      "cloth-library-1678",
+      "rope-library-2335",
+      "cloth-library-215",
+      "rope-library-718",
+      "cloth-library-162",
+      "rope-library-504",
+      "cloth-library-991",
+      "rope-library-545",
+      "cloth-library-1138",
+      "rope-library-65",
+      "cloth-library-146",
+      "rope-library-1329",
+      "cloth-library-266",
+      "rope-library-114",
+      "cloth-library-2375",
+      "rope-library-1937",
+      "cloth-library-1193",
+      "rope-library-2173",
+      "cloth-library-1414"
+    ],
+    "distinct_library_recordings": 24,
+    "dense_montage": "96 display windows repeat 24 recordings with time offsets; window count is not an experimental sample count.",
+    "scientific_role": "Task and material-correspondence explanation. No learned-model result, new intervention or synthetic prediction is shown.",
+    "correspondence": "Particle identity selected nearest the initial cloth centroid; initial and later states are both recorded reference states."
+  }
+}
