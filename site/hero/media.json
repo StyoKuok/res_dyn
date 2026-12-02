@@ -532,7 +532,7 @@
   ],
   "study_film": {
     "file": "study-demo.mp4",
-    "sha256": "413623c5f5aa954a509d635a78d19d97e75697c608eb8347c1f6dd5b7715056d",
+    "sha256": "a042840840f5953479b3087eb1dd5e3ac5237f97a95ed0d8992dbc41d110f0e1",
     "duration_seconds": 36,
     "chapters": [
       {
@@ -589,7 +589,41 @@
     ],
     "distinct_library_recordings": 24,
     "dense_montage": "96 display windows repeat 24 recordings with time offsets; window count is not an experimental sample count.",
-    "scientific_role": "Task and material-correspondence explanation. No learned-model result, new intervention or synthetic prediction is shown.",
-    "correspondence": "Particle identity selected nearest the initial cloth centroid; initial and later states are both recorded reference states."
+    "scientific_role": "Task footage with whole-object final-reference contours. No learned-model result, aggregate performance claim or new intervention is shown.",
+    "outline": "Final recorded object silhouette overlays the same recording; it is not a model prediction or desired manipulation goal."
+  },
+  "title_wall": {
+    "file": "title-wall.mp4",
+    "poster": "title-wall.webp",
+    "recordings": [
+      "rope-library-2385",
+      "cloth-library-2489",
+      "rope-library-2322",
+      "cloth-library-1922",
+      "rope-library-2084",
+      "cloth-library-1678",
+      "rope-library-2335",
+      "cloth-library-215",
+      "rope-library-718",
+      "cloth-library-162",
+      "rope-library-504",
+      "cloth-library-991",
+      "rope-library-545",
+      "cloth-library-1138",
+      "rope-library-65",
+      "cloth-library-146",
+      "rope-library-1329",
+      "cloth-library-266",
+      "rope-library-114",
+      "cloth-library-2375",
+      "rope-library-1937",
+      "cloth-library-1193",
+      "rope-library-2173",
+      "cloth-library-1414"
+    ],
+    "distinct_recordings": 24,
+    "sha256": "a9ab8fe552098729ecd247c0bbcdc68c2394d02c1395b58963d407868637c8ba",
+    "duration_seconds": 6,
+    "editing": "24 recorded clips composited with playback offsets; no synthesized motion or new inference."
   }
 }
